@@ -115,16 +115,31 @@ export default function PaymentCalendar() {
   endOfMonth.setHours(0, 0, 0, 0);
   const daysToEom = Math.round((endOfMonth.getTime() - new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()) / 86400000);
 
-  const mid = new Date(now.getFullYear(), now.getMonth(), 15);
-  mid.setHours(0, 0, 0, 0);
-  const daysToMid = Math.round((mid.getTime() - new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()) / 86400000);
+  // Two rolling date milestones: always show the next 15th and next end-of-month
+  const today2 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const milestones: { date: Date }[] = [];
+  // Current month 15th
+  const mid1 = new Date(now.getFullYear(), now.getMonth(), 15);
+  // Current month end
+  const eom1 = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+  // Next month 15th
+  const mid2 = new Date(now.getFullYear(), now.getMonth() + 1, 15);
+  // Next month end
+  const eom2 = new Date(now.getFullYear(), now.getMonth() + 2, 0);
+
+  for (const d of [mid1, eom1, mid2, eom2]) {
+    d.setHours(0, 0, 0, 0);
+    if (d > today2 && milestones.length < 2) milestones.push({ date: d });
+  }
 
   const dateBuckets: { label: string; maxDays: number }[] = [
     { label: "Due in 3 days", maxDays: 3 },
     { label: "Due in 7 days", maxDays: 7 },
-    { label: `Due by ${mid.toLocaleDateString("en-US", { month: "short", day: "numeric" })}`, maxDays: daysToMid },
-    { label: `Due by ${endOfMonth.toLocaleDateString("en-US", { month: "short", day: "numeric" })}`, maxDays: daysToEom },
-  ].filter((b) => b.maxDays >= 0);
+    ...milestones.map((m) => ({
+      label: `Due by ${m.date.toLocaleDateString("en-US", { month: "short", day: "numeric" })}`,
+      maxDays: Math.round((m.date.getTime() - today2.getTime()) / 86400000),
+    })),
+  ];
 
   const dueCounts = dateBuckets.map((b) => ({
     label: b.label,

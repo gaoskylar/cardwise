@@ -3,10 +3,90 @@ import { useNavigate } from "react-router-dom";
 import { getAllBenefits, updateBenefit } from "../services/api";
 import type { BenefitsSummary, BenefitWithCard, BenefitCategory } from "../types";
 import { BENEFIT_CATEGORY_LABELS, BENEFIT_CATEGORY_ORDER } from "../types";
+import { ChevronDown } from "lucide-react";
+
+// Merge same-name $0 passive benefits into one row with multiple cards
+interface MergedBenefit {
+  name: string;
+  description: string | null;
+  cards: { card_id: number; card_name: string; card_color: string }[];
+  // Use first benefit's data for display
+  first: BenefitWithCard;
+  merged: boolean;
+}
+
+function mergeBenefits(benefits: BenefitWithCard[]): (BenefitWithCard | MergedBenefit)[] {
+  const actionable: BenefitWithCard[] = [];
+  const passiveGroups = new Map<string, MergedBenefit>();
+
+  for (const b of benefits) {
+    if (b.is_actionable || b.annual_value > 0) {
+      actionable.push(b);
+    } else {
+      const key = b.name.toLowerCase();
+      const existing = passiveGroups.get(key);
+      if (existing) {
+        if (!existing.cards.some((c) => c.card_id === b.card_id)) {
+          existing.cards.push({ card_id: b.card_id, card_name: b.card_name, card_color: b.card_color });
+        }
+      } else {
+        passiveGroups.set(key, {
+          name: b.name,
+          description: b.description,
+          cards: [{ card_id: b.card_id, card_name: b.card_name, card_color: b.card_color }],
+          first: b,
+          merged: true,
+        });
+      }
+    }
+  }
+  return [...actionable, ...passiveGroups.values()];
+}
+
+function isMerged(item: BenefitWithCard | MergedBenefit): item is MergedBenefit {
+  return "merged" in item && item.merged;
+}
 
 const fmt = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`;
 
 type StatusFilter = "all" | "used" | "unused";
+
+function MergedRow({ item }: { item: MergedBenefit }) {
+  const [expanded, setExpanded] = useState(false);
+  const MAX_DOTS = 2;
+  const showDots = expanded ? item.cards : item.cards.slice(0, MAX_DOTS);
+  const extra = item.cards.length - MAX_DOTS;
+
+  return (
+    <tr>
+      <td>
+        <div style={{ fontWeight: 500 }}>{item.name}</div>
+        {item.description && <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 2 }}>{item.description}</div>}
+      </td>
+      <td>
+        <div style={{ display: "flex", alignItems: "center", gap: 4, flexWrap: "wrap" }}>
+          {showDots.map((c) => (
+            <span key={c.card_id} title={c.card_name} style={{ display: "inline-block", width: 8, height: 8, borderRadius: 2, background: c.card_color }} />
+          ))}
+          {!expanded && extra > 0 && (
+            <span
+              style={{ fontSize: 11, color: "var(--text-muted)", cursor: "pointer" }}
+              onClick={() => setExpanded(true)}
+            >+{extra}</span>
+          )}
+          <span style={{ fontSize: 12, color: "var(--text-muted)", marginLeft: 4 }}>{item.cards.length} cards</span>
+        </div>
+        {expanded && (
+          <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 4 }}>
+            {item.cards.map((c) => c.card_name).join(", ")}
+          </div>
+        )}
+      </td>
+      <td>—</td>
+      <td><span className="badge" style={{ background: "rgba(99, 102, 241, 0.1)", color: "var(--primary)" }}>Always On</span></td>
+    </tr>
+  );
+}
 
 export default function Benefits() {
   const [data, setData] = useState<BenefitsSummary | null>(null);
@@ -142,17 +222,19 @@ export default function Benefits() {
                   </tr>
                 </thead>
                 <tbody>
-                  {benefits.map((b) => (
+                  {mergeBenefits(benefits).map((item) => {
+                    if (isMerged(item)) {
+                      return <MergedRow key={`m-${item.name}`} item={item} />;
+                    }
+                    const b = item;
+                    return (
                     <tr key={b.id}>
                       <td>
                         <div style={{ fontWeight: 500 }}>{b.name}</div>
                         {b.description && <div style={{ fontSize: 12, color: "var(--text-muted)", marginTop: 2 }}>{b.description}</div>}
                       </td>
                       <td>
-                        <span
-                          style={{ cursor: "pointer", display: "flex", alignItems: "center", gap: 6 }}
-                          onClick={() => navigate(`/cards/${b.card_id}`)}
-                        >
+                        <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
                           <span style={{ display: "inline-block", width: 8, height: 8, borderRadius: 2, background: b.card_color }} />
                           {b.card_name}
                         </span>
@@ -184,7 +266,8 @@ export default function Benefits() {
                         )}
                       </td>
                     </tr>
-                  ))}
+                    );
+                  })}
                 </tbody>
               </table>
             </div>

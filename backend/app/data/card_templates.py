@@ -20,10 +20,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "DoorDash DashPass", "description": "Complimentary DashPass membership + $60 DoorDash credits", "annual_value": 96, "category": "dining", "reset_period": "annual"},
             {"name": "$50 Hotel Credit", "description": "Annual $50 hotel credit via Chase Travel", "annual_value": 50, "category": "hotel", "reset_period": "annual"},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $10,000 per person, $20,000 per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW when renting for business", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $500 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of protection on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
     },
     {
@@ -48,9 +44,6 @@ CARD_TEMPLATES = [
             {"name": "DoorDash DashPass", "description": "Complimentary DashPass + DoorDash credits", "annual_value": 96, "category": "dining", "reset_period": "annual"},
             {"name": "Lyft Pink", "description": "Complimentary Lyft Pink All Access membership", "annual_value": 120, "category": "lifestyle", "reset_period": "annual"},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $10,000 per person, $20,000 per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Delay Reimbursement", "description": "Up to $500 per ticket after 6+ hour delay", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -68,8 +61,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1.5},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $500 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
             {"name": "DoorDash DashPass", "description": "Complimentary DashPass for 1 year on activation", "annual_value": 96, "category": "dining", "reset_period": "annual"},
         ],
     },
@@ -88,8 +79,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $500 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Cell Phone Protection", "description": "Up to $800 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -107,8 +96,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $500 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
     },
     # ── American Express ──────────────────────────────────
@@ -132,8 +119,6 @@ CARD_TEMPLATES = [
             {"name": "$100 Resy Credit", "description": "$50 every 6 months at Resy restaurants (US only)", "annual_value": 100, "category": "credits", "reset_period": "semi_annual"},
             {"name": "$84 Dunkin' Credit", "description": "$7/month Dunkin' credit", "annual_value": 84, "category": "credits", "reset_period": "monthly"},
             {"name": "$100 Hotel Credit", "description": "Up to $100 credit at The Hotel Collection (2+ nights)", "annual_value": 100, "category": "credits", "reset_period": "annual"},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 2 extra years on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "Up to 100,000 MR points", "spend_required": 6000, "time_limit_months": 6},
     },
@@ -164,17 +149,6 @@ CARD_TEMPLATES = [
             {"name": "Global Entry/TSA PreCheck", "description": "$120 credit for Global Entry or TSA PreCheck", "annual_value": 24, "category": "travel", "reset_period": "annual"},
             {"name": "$209 CLEAR Credit", "description": "Annual CLEAR Plus membership reimbursement", "annual_value": 209, "category": "travel", "reset_period": "annual"},
             {"name": "$300 Equinox Credit", "description": "$300/yr toward Equinox membership only", "annual_value": 300, "category": "lifestyle", "reset_period": "annual"},
-            {"name": "Centurion Lounge Access", "description": "Free entry; guests $50 each (free 2 guests at $75k+ spend)", "annual_value": 0, "category": "lounge", "is_actionable": False},
-            {"name": "Priority Pass Select", "description": "Unlimited PPS lounge access + 2 guests", "annual_value": 0, "category": "lounge", "is_actionable": False},
-            {"name": "Delta Sky Club Access", "description": "6 visits/Medallion year on same-day Delta flights ($29/guest); unlimited at $75k+ spend", "annual_value": 0, "category": "lounge", "is_actionable": False},
-            {"name": "FHR Hotel Benefits", "description": "Room upgrade, free breakfast, late checkout, amenity credit at Fine Hotels+Resorts", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Hilton Gold Status", "description": "Complimentary Hilton Honors Gold status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Gold Status", "description": "Complimentary Marriott Bonvoy Gold Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "$800 Cell Phone Protection", "description": "Up to $800/claim, 2 claims/yr, $50 deductible (pay phone bill with card)", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Car Rental Loss & Damage", "description": "Secondary coverage up to $75,000", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $10,000 per covered trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Delay Insurance", "description": "Up to $500 for delays of 6+ hours", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "Up to 175,000 MR points", "spend_required": 8000, "time_limit_months": 6},
     },
@@ -194,10 +168,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 1 extra year on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Return Protection", "description": "Refund up to $300 per item within 90 days if merchant won't take it back", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Car Rental Loss & Damage", "description": "Secondary coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -215,8 +185,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 1 extra year on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
     },
     # ── Capital One ───────────────────────────────────────
@@ -238,9 +206,6 @@ CARD_TEMPLATES = [
             {"name": "10,000 Anniversary Miles", "description": "Bonus miles every account anniversary", "annual_value": 110, "category": "credits", "is_actionable": False},
             {"name": "Priority Pass Lounge", "description": "Unlimited Priority Pass + Capital One Lounges", "annual_value": 429, "category": "lounge", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Hertz President's Circle", "description": "Complimentary Hertz rental car elite status", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $2,000 per person per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW/LDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -257,8 +222,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Car Rental Insurance", "description": "Secondary CDW/LDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Travel Accident Insurance", "description": "Up to $250,000 coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -277,8 +240,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Extended Warranty", "description": "Extends manufacturer's warranty by 1 year", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Travel Accident Insurance", "description": "Up to $250,000 coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     {
@@ -293,8 +254,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1.5},
         ],
         "benefits": [
-            {"name": "Extended Warranty", "description": "Extends manufacturer's warranty by 1 year", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Travel Accident Insurance", "description": "Up to $250,000 coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
     },
     # ── Citi ───────────────────────────────────────────────
@@ -310,8 +269,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 2, "description": "1% on purchase + 1% on payment"},
         ],
         "benefits": [
-            {"name": "Citi Entertainment", "description": "Access to presale tickets and events", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "24 months extended on manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
     },
     {
@@ -330,7 +287,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Citi Entertainment", "description": "Access to presale tickets and events", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
         ],
     },
     {
@@ -351,8 +307,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "$100 Hotel Credit", "description": "Annual $100 savings on single hotel stay of $500+", "annual_value": 100, "category": "hotel", "reset_period": "annual"},
-            {"name": "Trip Delay Protection", "description": "Up to $500 for delays of 3+ hours", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Citi Entertainment", "description": "Access to presale tickets and events", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
         ],
     },
     # ── Discover ──────────────────────────────────────────
@@ -371,9 +325,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Cashback Match", "description": "Discover matches all cashback earned in the first year", "annual_value": 0, "category": "credits", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Free FICO Score", "description": "Access to your FICO score on every statement", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
         ],
     },
     # ── Wells Fargo ───────────────────────────────────────
@@ -389,8 +340,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 2},
         ],
         "benefits": [
-            {"name": "Cell Phone Protection", "description": "Up to $600 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Visa Signature Concierge", "description": "24/7 concierge service", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
         ],
     },
     {
@@ -411,8 +360,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Cell Phone Protection", "description": "Up to $600 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Roadside Dispatch", "description": "24/7 roadside assistance", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
     },
     # ── Chase Business ────────────────────────────────────
@@ -431,10 +378,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Cell Phone Protection", "description": "Up to $1,000 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $5,000 per person, $10,000 per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "100,000 UR points", "spend_required": 15000, "time_limit_months": 3},
     },
@@ -453,8 +396,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$750 cash back", "spend_required": 6000, "time_limit_months": 3},
     },
@@ -470,8 +411,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1.5},
         ],
         "benefits": [
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 120 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Extra year of manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$750 cash back", "spend_required": 6000, "time_limit_months": 3},
     },
@@ -494,8 +433,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at any Category 1-4 Hyatt hotel each card anniversary", "annual_value": 150, "category": "hotel", "is_actionable": False},
-            {"name": "Hyatt Discoverist Status", "description": "Complimentary World of Hyatt Discoverist status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Extra Free Night", "description": "Earn a 2nd free night (Cat 1-4) after $15,000 spend in card year", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "60,000 Hyatt points", "spend_required": 6000, "time_limit_months": 6},
     },
@@ -516,8 +453,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at IHG hotels up to 40,000 points value each anniversary", "annual_value": 80, "category": "hotel", "is_actionable": False},
-            {"name": "IHG Platinum Elite Status", "description": "Complimentary IHG Platinum Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "4th Night Free", "description": "4th night free on IHG reward nights", "annual_value": 0, "category": "hotel", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
         ],
         "signup_bonus": {"bonus_description": "175,000 IHG points", "spend_required": 3000, "time_limit_months": 3},
@@ -539,7 +474,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at Marriott hotels up to 35,000 points value each anniversary", "annual_value": 150, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Silver Elite", "description": "Complimentary Marriott Bonvoy Silver Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "3 Free Night Awards (up to 50,000 points each)", "spend_required": 3000, "time_limit_months": 3},
     },
@@ -558,10 +492,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "MPX 25% Bonus", "description": "25% extra UA Miles on Mileage Plus X purchases", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "XN Award Space", "description": "Access to extra economy XN award seats on United", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "25% Off Inflight", "description": "25% off United inflight purchases", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "40,000 UA Miles", "spend_required": 1000, "time_limit_months": 3},
     },
@@ -582,7 +512,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "Free Checked Bag", "description": "First checked bag free on United flights for you and a companion", "annual_value": 140, "category": "travel", "is_actionable": False},
             {"name": "2 United Club Passes", "description": "2 one-time United Club lounge passes per year", "annual_value": 100, "category": "lounge", "reset_period": "annual"},
-            {"name": "Priority Boarding", "description": "Priority boarding on United flights", "annual_value": 0, "category": "travel", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
         ],
         "signup_bonus": {"bonus_description": "60,000 United miles", "spend_required": 3000, "time_limit_months": 3},
@@ -626,9 +555,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "$300 Statement Credits", "description": "Up to $300/year ($100 per quarter) for select business purchases (FedEx, Grubhub, etc.)", "annual_value": 300, "category": "credits", "reset_period": "quarterly"},
-            {"name": "25% Airline Bonus", "description": "25% points back when using points for flights via Amex Travel (up to 250,000 pts/year)", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 2 extra years on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "100,000 MR points", "spend_required": 10000, "time_limit_months": 3},
     },
@@ -650,12 +576,9 @@ CARD_TEMPLATES = [
             {"name": "$200 Dell Credit", "description": "$100 semi-annually for Dell purchases", "annual_value": 200, "category": "credits", "reset_period": "semi_annual"},
             {"name": "$120 Adobe Credit", "description": "$10/month for Adobe products", "annual_value": 120, "category": "credits", "reset_period": "monthly"},
             {"name": "$150 Indeed Credit", "description": "Annual Indeed advertising credit", "annual_value": 150, "category": "credits", "reset_period": "annual"},
-            {"name": "Centurion Lounge Access", "description": "Access to Amex Centurion Lounges worldwide", "annual_value": 0, "category": "lounge", "is_actionable": False},
             {"name": "Priority Pass", "description": "Unlimited Priority Pass Select for cardholder", "annual_value": 429, "category": "lounge", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
             {"name": "CLEAR Plus Credit", "description": "Up to $189 credit for CLEAR Plus membership", "annual_value": 189, "category": "travel", "reset_period": "annual"},
-            {"name": "Hilton Gold Status", "description": "Complimentary Hilton Honors Gold status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Gold Status", "description": "Complimentary Marriott Bonvoy Gold Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "Up to 300,000 MR points", "spend_required": 30000, "time_limit_months": 6},
     },
@@ -676,7 +599,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Free Checked Bag", "description": "First checked bag free on Delta flights", "annual_value": 120, "category": "travel", "is_actionable": False},
-            {"name": "Priority Boarding", "description": "Main Cabin 1 priority boarding on Delta flights", "annual_value": 0, "category": "travel", "is_actionable": False},
             {"name": "$200 Resy Credit", "description": "$100 semi-annual dining credit at Resy restaurants", "annual_value": 200, "category": "credits", "reset_period": "semi_annual"},
         ],
         "signup_bonus": {"bonus_description": "40,000 Delta miles + $200 statement credit", "spend_required": 3000, "time_limit_months": 6},
@@ -700,7 +622,6 @@ CARD_TEMPLATES = [
             {"name": "Free Checked Bag", "description": "First checked bag free on Delta flights", "annual_value": 120, "category": "travel", "is_actionable": False},
             {"name": "Companion Certificate", "description": "Annual domestic main cabin round-trip companion certificate", "annual_value": 300, "category": "travel", "is_actionable": False},
             {"name": "$200 Resy Credit", "description": "$100 semi-annual dining credit at Resy restaurants", "annual_value": 200, "category": "credits", "reset_period": "semi_annual"},
-            {"name": "Priority Boarding", "description": "Main Cabin 1 priority boarding on Delta flights", "annual_value": 0, "category": "travel", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
         ],
         "signup_bonus": {"bonus_description": "50,000 Delta miles + $200 statement credit", "spend_required": 4000, "time_limit_months": 6},
@@ -720,10 +641,8 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "Free Checked Bag", "description": "First checked bag free on Delta flights", "annual_value": 120, "category": "travel", "is_actionable": False},
             {"name": "Companion Certificate", "description": "Annual domestic first-class or Comfort+ companion certificate", "annual_value": 500, "category": "travel", "is_actionable": False},
-            {"name": "Delta Sky Club Access", "description": "Access to Delta Sky Clubs when flying Delta", "annual_value": 0, "category": "lounge", "is_actionable": False},
             {"name": "$200 Resy Credit", "description": "$100 semi-annual dining credit at Resy restaurants", "annual_value": 200, "category": "credits", "reset_period": "semi_annual"},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Priority Boarding", "description": "Priority boarding on Delta flights", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "60,000 Delta miles", "spend_required": 5000, "time_limit_months": 6},
     },
@@ -744,8 +663,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 3},
         ],
         "benefits": [
-            {"name": "Hilton Silver Status", "description": "Complimentary Hilton Honors Silver status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "80,000 Hilton points", "spend_required": 2000, "time_limit_months": 6},
     },
@@ -765,10 +682,7 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 3},
         ],
         "benefits": [
-            {"name": "Hilton Gold Status", "description": "Complimentary Hilton Honors Gold status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "Annual Free Night", "description": "1 free weekend night after $15,000 spend in calendar year", "annual_value": 0, "category": "hotel", "is_actionable": False},
             {"name": "Priority Pass", "description": "10 Priority Pass lounge visits per year", "annual_value": 100, "category": "lounge", "reset_period": "annual"},
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "130,000 Hilton points", "spend_required": 3000, "time_limit_months": 6},
     },
@@ -790,7 +704,6 @@ CARD_TEMPLATES = [
             {"name": "$250 Hilton Resort Credit", "description": "Annual statement credit for Hilton resort purchases", "annual_value": 250, "category": "hotel", "reset_period": "annual"},
             {"name": "$250 Airline Fee Credit", "description": "Annual credit for airline incidental fees", "annual_value": 250, "category": "travel", "reset_period": "annual"},
             {"name": "Annual Free Night", "description": "1 free weekend night at any Hilton property (no category cap)", "annual_value": 300, "category": "hotel", "is_actionable": False},
-            {"name": "Hilton Diamond Status", "description": "Complimentary Hilton Honors Diamond status", "annual_value": 0, "category": "hotel", "is_actionable": False},
             {"name": "Priority Pass", "description": "Unlimited Priority Pass Select membership", "annual_value": 429, "category": "lounge", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "175,000 Hilton points", "spend_required": 6000, "time_limit_months": 6},
@@ -812,8 +725,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at Marriott hotels up to 35,000 points value each anniversary", "annual_value": 120, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Silver Elite", "description": "Complimentary Marriott Bonvoy Silver Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "15 Elite Night Credits", "description": "15 elite night credits each calendar year", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "3 Free Night Awards (up to 35,000 points each)", "spend_required": 3000, "time_limit_months": 6},
     },
@@ -835,7 +746,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at Marriott hotels up to 85,000 points value each anniversary", "annual_value": 400, "category": "hotel", "is_actionable": False},
             {"name": "$300 Marriott Credit", "description": "Annual $25/month credit at Marriott properties", "annual_value": 300, "category": "hotel", "reset_period": "monthly"},
-            {"name": "Marriott Platinum Elite", "description": "Complimentary Marriott Bonvoy Platinum Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
             {"name": "Priority Pass", "description": "Unlimited Priority Pass Select membership", "annual_value": 429, "category": "lounge", "is_actionable": False},
             {"name": "$100 Property Credit", "description": "$100 credit at The Ritz-Carlton or St. Regis (2+ night stay)", "annual_value": 100, "category": "hotel", "reset_period": "annual"},
         ],
@@ -856,8 +766,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at Marriott hotels up to 50,000 points value each anniversary", "annual_value": 200, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Gold Elite", "description": "Complimentary Marriott Bonvoy Gold Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "25 Elite Night Credits", "description": "25 elite night credits each calendar year", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "155,000 Marriott Bonvoy points", "spend_required": 4000, "time_limit_months": 6},
     },
@@ -879,7 +787,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "$189 CLEAR Plus Credit", "description": "Annual credit for CLEAR Plus membership", "annual_value": 189, "category": "travel", "reset_period": "annual"},
             {"name": "LoungeBuddy Credit", "description": "$100 annual LoungeBuddy credit", "annual_value": 100, "category": "lounge", "reset_period": "annual"},
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "40,000 MR points", "spend_required": 3000, "time_limit_months": 6},
     },
@@ -897,8 +804,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1.25},
         ],
         "benefits": [
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Travel Accident Insurance", "description": "Up to $250,000 coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "20,000 miles", "spend_required": 500, "time_limit_months": 3},
     },
@@ -921,9 +826,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "$100 Hotel Credit", "description": "Annual $100 savings on single hotel stay of $500+ via thankyou.com", "annual_value": 100, "category": "hotel", "reset_period": "annual"},
-            {"name": "Trip Delay Protection", "description": "Up to $500 for delays of 3+ hours", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Citi Entertainment", "description": "Access to presale tickets and events", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "75,000 TYP points", "spend_required": 4000, "time_limit_months": 3},
     },
@@ -947,8 +849,6 @@ CARD_TEMPLATES = [
             {"name": "Priority Pass Lounge", "description": "Unlimited Priority Pass Select membership", "annual_value": 429, "category": "lounge", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
             {"name": "$100 Hotel Credit", "description": "Annual $100 credit at select hotels", "annual_value": 100, "category": "hotel", "reset_period": "annual"},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $10,000 per person per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "100,000 TYP points", "spend_required": 6000, "time_limit_months": 3},
     },
@@ -967,13 +867,7 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Free Checked Bag", "description": "First checked bag free on AA domestic flights for you + up to 4 companions", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Priority Boarding", "description": "Preferred boarding on AA flights", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "25% Inflight Savings", "description": "25% off inflight food, beverages, and Wi-Fi on AA flights", "annual_value": 0, "category": "travel", "is_actionable": False},
             {"name": "$180 Turo Credit", "description": "Up to $30/month Turo credit (through Oct 2026)", "annual_value": 180, "category": "credits", "reset_period": "monthly"},
-            {"name": "Reduced Mileage Awards", "description": "7,500 mile discount on AA MileSAAver awards to select destinations", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $5,000 per ticket", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "80,000 AA Miles", "spend_required": 4000, "time_limit_months": 3},
     },
@@ -994,8 +888,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Cell Phone Protection", "description": "Up to $600 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$200 statement credit", "spend_required": 1000, "time_limit_months": 3},
     },
@@ -1017,7 +909,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "$30 Streaming Credit", "description": "Annual $30 credit for streaming services", "annual_value": 30, "category": "streaming", "reset_period": "annual"},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
         ],
         "signup_bonus": {"bonus_description": "50,000 points", "spend_required": 2000, "time_limit_months": 4},
@@ -1039,7 +930,6 @@ CARD_TEMPLATES = [
             {"name": "$325 Travel Credit", "description": "Annual statement credit for travel and dining purchases", "annual_value": 325, "category": "credits", "reset_period": "annual"},
             {"name": "Priority Pass Lounge", "description": "Unlimited Priority Pass Select membership", "annual_value": 429, "category": "lounge", "is_actionable": False},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "50,000 points", "spend_required": 4500, "time_limit_months": 3},
     },
@@ -1057,7 +947,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Cell Phone Protection", "description": "Up to $600 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$200 cash back", "spend_required": 1000, "time_limit_months": 4},
     },
@@ -1076,9 +965,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1},
         ],
         "benefits": [
-            {"name": "Preferred Rewards Boost", "description": "Earn 25-75% more rewards with Preferred Rewards (based on BoA/Merrill balance)", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "1 extra year on manufacturer's warranty", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$200 cash back", "spend_required": 1000, "time_limit_months": 3},
     },
@@ -1098,8 +984,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "$100 Airline Incidental Credit", "description": "Annual credit for airline incidental fees", "annual_value": 100, "category": "travel", "reset_period": "annual"},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Preferred Rewards Boost", "description": "Earn 25-75% more rewards with Preferred Rewards", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "60,000 points", "spend_required": 4000, "time_limit_months": 3},
     },
@@ -1115,8 +999,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1.5},
         ],
         "benefits": [
-            {"name": "Preferred Rewards Boost", "description": "Earn 25-75% more rewards with Preferred Rewards (up to 2.625% on everything)", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per claim for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "$200 cash back", "spend_required": 1000, "time_limit_months": 3},
     },
@@ -1138,11 +1020,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Companion Fare", "description": "$99 companion fare (+taxes) annually when spending $6,000+/yr", "annual_value": 200, "category": "travel", "is_actionable": False},
-            {"name": "Free Checked Bag", "description": "Free first checked bag for you + up to 6 companions", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Priority Boarding", "description": "Board before general boarding", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "20% Back Inflight", "description": "20% back on Alaska Airlines inflight purchases", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "BoA Relationship Bonus", "description": "10% bonus miles with BoA checking/savings", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "85,000 Alaska Miles", "spend_required": 4500, "time_limit_months": 4},
     },
@@ -1162,13 +1039,7 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "25k Companion Fare", "description": "Annual 25k global companion fare; 100k companion when spending $60k+/yr", "annual_value": 400, "category": "travel", "is_actionable": False},
-            {"name": "Alaska Lounge Passes", "description": "8 Alaska Lounge passes + 8 Wi-Fi passes per year (2 each per quarter)", "annual_value": 0, "category": "lounge", "is_actionable": False},
             {"name": "$120 TSA PreCheck", "description": "TSA PreCheck application fee reimbursement", "annual_value": 24, "category": "travel", "reset_period": "annual"},
-            {"name": "Free Checked Bag", "description": "Free first checked bag for you + up to 6 companions", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "BoA Relationship Bonus", "description": "10% bonus miles with BoA checking/savings", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Flight Delay Voucher", "description": "$50 voucher for cancellation or 2+ hour delays", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Free Same-Day Standby", "description": "Free same-day flight changes, up to $50 savings", "annual_value": 0, "category": "travel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "100,000 Alaska Miles", "spend_required": 6000, "time_limit_months": 3},
     },
@@ -1188,10 +1059,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Rent Payments", "description": "Earn points paying rent with no fees (1x, 2x on Rent Day)", "annual_value": 0, "category": "lifestyle"},
-            {"name": "Transfer Partners", "description": "Transfer to major airline and hotel partners (AA, United, Hyatt, IHG, etc.)", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "No Foreign Transaction Fee", "description": "No fee on purchases made outside the US", "annual_value": 0, "category": "travel", "is_actionable": False},
-            {"name": "Cell Phone Protection", "description": "Up to $800 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $5,000 per person per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "Points vary by promotion", "spend_required": 0, "time_limit_months": 0},
     },
@@ -1214,8 +1081,6 @@ CARD_TEMPLATES = [
         "benefits": [
             {"name": "$50 Saks Credit", "description": "$50 annual Saks Fifth Avenue credit", "annual_value": 50, "category": "shopping", "reset_period": "annual"},
             {"name": "Global Entry/TSA PreCheck", "description": "$100 credit every 4 years", "annual_value": 25, "category": "travel", "reset_period": "annual"},
-            {"name": "Purchase Protection", "description": "Up to $10,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 2 extra years on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "Up to 50,000 MR points", "spend_required": 4000, "time_limit_months": 6},
     },
@@ -1238,9 +1103,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "$50 Airline Credit", "description": "Annual airline statement credit", "annual_value": 50, "category": "travel", "reset_period": "annual"},
-            {"name": "Cell Phone Protection", "description": "Up to $800 per claim when you pay your phone bill with this card", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Trip Cancellation Insurance", "description": "Up to $10,000 per person, $20,000 per trip", "annual_value": 0, "category": "insurance", "is_actionable": False},
-            {"name": "Primary Car Rental Insurance", "description": "Primary CDW coverage", "annual_value": 0, "category": "insurance", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "60,000 points", "spend_required": 4000, "time_limit_months": 3},
     },
@@ -1258,9 +1120,6 @@ CARD_TEMPLATES = [
             {"category": "other", "reward_rate": 1, "description": "20% bonus for 20+ transactions per billing period"},
         ],
         "benefits": [
-            {"name": "20% Transaction Bonus", "description": "Earn 20% extra points when you make 20+ purchases per billing period", "annual_value": 0, "category": "lifestyle", "is_actionable": False},
-            {"name": "Purchase Protection", "description": "Up to $1,000 per purchase for 90 days", "annual_value": 0, "category": "shopping", "is_actionable": False},
-            {"name": "Extended Warranty", "description": "Up to 1 extra year on eligible warranties", "annual_value": 0, "category": "shopping", "is_actionable": False},
         ],
     },
     # ── Marriott Bonvoy Business ──────────────────────────
@@ -1281,8 +1140,6 @@ CARD_TEMPLATES = [
         ],
         "benefits": [
             {"name": "Annual Free Night", "description": "1 free night at Marriott hotels up to 35,000 points value each anniversary", "annual_value": 150, "category": "hotel", "is_actionable": False},
-            {"name": "Marriott Gold Elite", "description": "Complimentary Marriott Bonvoy Gold Elite status", "annual_value": 0, "category": "hotel", "is_actionable": False},
-            {"name": "15 Elite Night Credits", "description": "15 elite night credits each calendar year", "annual_value": 0, "category": "hotel", "is_actionable": False},
         ],
         "signup_bonus": {"bonus_description": "125,000 Marriott Bonvoy points", "spend_required": 5000, "time_limit_months": 3},
     },

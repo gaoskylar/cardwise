@@ -444,12 +444,7 @@ export default function CardDetail({ cardId, onClose, onDeleted, onUpdated }: Pr
             </div>
             <div style={{ display: "flex", gap: 8 }}>
               {editingRules ? (
-                <>
-                  <button className="btn btn-danger" disabled={selectedRules.size === 0} onClick={handleDeleteSelectedRules}>
-                    <Trash2 size={14} /> Delete{selectedRules.size > 0 ? ` (${selectedRules.size})` : ""}
-                  </button>
-                  <button className="btn btn-ghost" onClick={() => { setEditingRules(false); setSelectedRules(new Set()); }}>Cancel</button>
-                </>
+                <button className="btn btn-ghost" onClick={() => setEditingRules(false)}>Done</button>
               ) : (
                 <>
                   {card.cashback_rules.length > 0 && (
@@ -484,7 +479,13 @@ export default function CardDetail({ cardId, onClose, onDeleted, onUpdated }: Pr
                       <td>{rule.is_rotating ? <span className="badge badge-warning">Q{rule.quarter} Rotating</span> : "Permanent"}</td>
                       <td>{rule.annual_cap ? `${fmt(rule.annual_cap)}${rule.is_rotating ? "/qtr" : "/yr"}` : "—"}</td>
                       <td style={{ color: "var(--text-muted)" }}>{rule.description || "-"}</td>
-                      <td><input type="checkbox" checked={selectedRules.has(rule.id)} onChange={() => toggleRule(rule.id)} style={{ accentColor: "var(--danger)" }} /></td>
+                      <td>
+                        <button
+                          style={{ background: "none", border: "none", color: "var(--danger)", cursor: "pointer", padding: 2, opacity: 0.6 }}
+                          onClick={async () => { await deleteCashbackRule(card.id, rule.id); load(); onUpdated(); }}
+                          title="Delete"
+                        ><X size={16} /></button>
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -527,12 +528,7 @@ export default function CardDetail({ cardId, onClose, onDeleted, onUpdated }: Pr
             <h2>Benefits & Perks (Total: {fmt(totalBenefitsValue)}/yr)</h2>
             <div style={{ display: "flex", gap: 8 }}>
               {editingBenefits ? (
-                <>
-                  <button className="btn btn-danger" disabled={selectedBenefits.size === 0} onClick={handleDeleteSelectedBenefits}>
-                    <Trash2 size={14} /> Delete{selectedBenefits.size > 0 ? ` (${selectedBenefits.size})` : ""}
-                  </button>
-                  <button className="btn btn-ghost" onClick={() => { setEditingBenefits(false); setSelectedBenefits(new Set()); }}>Cancel</button>
-                </>
+                <button className="btn btn-ghost" onClick={() => setEditingBenefits(false)}>Done</button>
               ) : (
                 <>
                   {card.benefits.length > 0 && (
@@ -561,7 +557,13 @@ export default function CardDetail({ cardId, onClose, onDeleted, onUpdated }: Pr
                 {sortedBenefits.map((b) => (
                   <tr key={b.id}>
                     {benefitCells(b)}
-                    <td><input type="checkbox" checked={selectedBenefits.has(b.id)} onChange={() => toggleBenefit(b.id)} style={{ accentColor: "var(--danger)" }} /></td>
+                    <td>
+                      <button
+                        style={{ background: "none", border: "none", color: "var(--danger)", cursor: "pointer", padding: 2, opacity: 0.6 }}
+                        onClick={async () => { await deleteBenefit(card.id, b.id); load(); onUpdated(); }}
+                        title="Delete"
+                      ><X size={16} /></button>
+                    </td>
                   </tr>
                 ))}
               </tbody>
